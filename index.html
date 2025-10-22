@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scoreboard Jiu-Jitsu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="timer" id="timer">00:00</div>
+
+  <div class="buttons">
+    <button id="start">Start</button>
+    <button id="pause">Pause</button>
+    <button id="reset">Reset</button>
+  </div>
+
+  <div class="scoreboard">
+    <div class="team merah-box">
+      <h2 id="judulMerah">Sudut Merah</h2>
+      <p class="poin"><span id="merahScore">0</span></p>
+      <p class="advantage"><span id="merahAdv">0</span></p>
+      <p class="penalty"><span id="merahPen">0</span></p><br>
+      <div class="controls">
+        <button onclick="add('merah', 'score', 2)">+2</button>
+        <button onclick="add('merah', 'score', 3)">+3</button>
+        <button onclick="add('merah', 'score', 4)">+4</button>
+        <button onclick="add('merah', 'score', -1)">-1</button> <br>
+        <button onclick="add('merah', 'adv', 1)">+Adv</button>
+        <button onclick="add('merah', 'adv', -1)">-Adv</button>
+        <button onclick="add('merah', 'pen', 1)">+Pen</button>
+        <button onclick="add('merah', 'pen', -1)">-Pen</button>
+        <button onclick="tampilkanPemenang('merah')">Win</button>
+      </div>
+    </div>
+
+    <div class="team biru-box">
+      <h2 id="judulBiru">Sudut Biru</h2>
+      <p class="poin"><span id="biruScore">0</span></p>
+      <p class="advantage"><span id="biruAdv">0</span></p>
+      <p class="penalty"><span id="biruPen">0</span></p><br>
+      <div class="controls">
+        <button onclick="add('biru', 'score', 2)">+2</button>
+        <button onclick="add('biru', 'score', 3)">+3</button>
+        <button onclick="add('biru', 'score', 4)">+4</button>
+        <button onclick="add('biru', 'score', -1)">-1</button> <br>
+        <button onclick="add('biru', 'adv', 1)">+Adv</button>
+        <button onclick="add('biru', 'adv', -1)">-Adv</button>
+        <button onclick="add('biru', 'pen', 1)">+Pen</button>
+        <button onclick="add('biru', 'pen', -1)">-Pen</button>
+        <button onclick="tampilkanPemenang('biru')">Win</button>
+      </div>
+    </div>
+  </div>
+  <div class="atur">
+    <p class="ngatur"><a href="pengaturan.html">Setting</a></p>
+  </div>
+  
+
+  <!-- Overlay Pemenang -->   
+   <div id="winnerOverlay">
+     <div class="winner-box">
+       <h1 id="winnerText">🏆 Dimenangkan oleh Sudut 🏆</h1>
+       <button id="closeOverlay">Tutup</button>
+     </div>
+   </div>
+
+   <script src="script.js"></script>
+</body>
+</html>
